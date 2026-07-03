@@ -45,7 +45,7 @@ export default function CreateRoom() {
             <input
               value={displayName}
               onChange={(e) => setDisplayName(e.target.value)}
-              placeholder="Yingkai"
+              placeholder="Anonymous"
             />
           </label>
           <label>
